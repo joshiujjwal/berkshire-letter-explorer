@@ -26,7 +26,7 @@
 - [x] Render searchable, theme-filterable timeline.
 - [x] Render selected letter cards with source links.
 - [x] Render native SVG performance chart and accessible table.
-- [ ] Add browser automation after approving dev dependencies.
+- [x] Add approved development-only Playwright browser checks for startup, filters, year links, error reporting, keyboard navigation, and narrow layouts.
 
 ## Phase 3: Editorial Review ⬜
 

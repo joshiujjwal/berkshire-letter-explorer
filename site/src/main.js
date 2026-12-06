@@ -47,11 +47,11 @@ const renderTimeline = () => {
   const list = $('#timeline');
   list.replaceChildren();
   if (!state.filtered.length) {
-    list.append(el('p', { className: 'empty-state' }, [text('No letters match the current filters.')]));
+    list.append(el('li', { className: 'empty-state' }, [text('No letters match the current filters.')]));
     return;
   }
   for (const letter of state.filtered) {
-    const button = el('button', { type: 'button', class: letter.year === state.selectedYear ? 'selected' : '' }, [text(String(letter.year))]);
+    const button = el('button', { type: 'button', 'aria-pressed': letter.year === state.selectedYear, class: letter.year === state.selectedYear ? 'selected' : '' }, [text(String(letter.year))]);
     button.addEventListener('click', () => selectYear(letter.year));
     list.append(el('li', {}, [button]));
   }

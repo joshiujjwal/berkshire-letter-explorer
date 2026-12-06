@@ -21,6 +21,17 @@ npm run dev
 
 Open <http://127.0.0.1:4173/>.
 
+## Browser checks
+
+```bash
+npx playwright install chromium
+npm run test:browser
+```
+
+Playwright checks the landing page in desktop and mobile Chromium, using local data
+and a project-prefixed static server. The Pages workflow runs these checks before
+deployment. Browser reports and traces are ignored by Git.
+
 ## Source boundaries
 
 This project links to Berkshire Hathaway's official archive. It stores original summaries and structured citations, not full letters or PDFs. It is unaffiliated with Berkshire Hathaway and is not financial advice.
